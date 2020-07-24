@@ -1,4 +1,4 @@
-| LBLRTM Version | Release Date | Notes |
+| MT_CKD Version | Release Date | Notes |
 | :--- | :--- | :--- |
 | v3.3 | November 2019 | <ul><li>Added O<sub>2</sub> Schumann-Runge continuum from 55000-87000 cm<sup>-1</sup> based on Lu _et al._ (2010), with adjustments made to account for optical depths due to Schumann-Runge lines (E. Mlawer)</li><li>Extended Rayleigh down to 820 cm<sup>-1</sup> (K. Cady-Pereira, J. Delamere)</li></ul> |
 | v3.2 | August 2017 | <ul><li>New self continnum coefficients in window regions for wavenumbers greater than 2000 cm<sup>-1</sup> were added and self continuum temperature dependence from 1800-3500 cm<sup>-1</sup> was updated (E.J. Mlawer, M.J. Alvarado, K.E. Cady-Pereira). The following analyses were used in this revision: <ul><li>Campargue _et al._, 2016, doi:10.1002/2016JD025531</li><li>Mondelain _et al._, 2014, doi:10.1002/2013JD021319</li><li>Ventrillard _et al._, 2015, doi:10.1063/1.4931811</li><li>Richard _et al._, 2017, doi:10.1016/j.jqsrt.2017.06.037</li><li>New examination of IASI cases used in Alvarado _et al._ (2013) and Mlawer _et al._ (2012) and AERI and AIRS cases in Mlawer _et al._ (2012)</li></ul></li>|
