@@ -26,7 +26,7 @@ git push origin master
 
 3. Update Wiki pages (certainly [What's New](https://github.com/AER-RC/mt-ckd/wiki/What's-New), possibly others like [References and Publications](https://github.com/AER-RC/mt-ckd/wiki/References-and-Publications))
 
-4. update `README.md` files ([Cloning the Latest Release](https://github.com/AER-RC/mt-ckd#cloning-the-latest-release-) section and anything else that might refer to previous release)
+4. update `README.md` files ([Cloning the Latest Release](https://github.com/AER-RC/mt-ckd/blob/master/README.md#cloning-the-latest-release) section and anything else that might refer to previous release)
 
 5. Download Release/Tag into `/nas/project/rc_static/models/aer_cntnm` or model of interest
 
