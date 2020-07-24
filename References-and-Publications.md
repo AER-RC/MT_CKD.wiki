@@ -9,3 +9,7 @@ Mlawer, E. J., Turner, D. D., Paine, S. N., Palchetti, L., Bianchini, G., Payne,
 Delamere, J.S., S.A. Clough, V.H. Payne, E.J. Mlawer, D.D. Turner, and R.R. Gamache, A far-infrared radiative closure study in the Arctic: Application to water vapor, _J. Geophys. Res._, **115**, D17106, doi: 10.1029/2009JD012968, 2010.
 
 Payne, V. H., E. J. Mlawer, K.E. Cady-Pereira and J-L. Moncet, Water vapor continuum absorption in the microwave, _IEEE Trans. Geosci. Remote Sens_, **49**(6), 2194-2208, doi 10.1109/TGRS.2010.209141, 2011.
+
+# Principal Reference for CKD Water Vapor Continuum Model
+
+Clough, S. A., F. X. Kneizys, and R. W. Davies: Line shape and the water vapor continuum, _Atmos. Res._, **23**, 229-241, 1989.
