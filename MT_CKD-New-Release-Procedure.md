@@ -38,11 +38,6 @@ tar xvf cntnm_v3.4.tar.gz
 mv mt-ckd-3.4 cntnm
 ```
 
-8. pull release into local version (automated every Sunday evening)
+6. Local version update
 
-```
-cd /nas/project/rc/rc1/cntnm_local_version
-git pull
-```
-
-9. build local version (automated every Sunday evening)
+This procedure is identical to what is done for [LBLRTM](https://github.com/AER-RC/LBLRTM/wiki/LBLRTM-New-Release-Procedure).
