@@ -1,6 +1,26 @@
 For the purposes of this documentation, the assumed MT_CKD release version is v3.4 (coming July 2020). The steps for a new release are:
 
-1. Push new code to a branch and submit merge/pull request:
+1. Most of the continuum code is linked to the [LBLRTM repository](https://github.com/AER-RC/LBLRTM). Specifically, these files require the LBLRTM repository to be a submodule in the MT-CKD repository:
+
+```
+contnm.f90
+lblparams.f90
+phys_consts.f90
+planet_earth.f90
+```
+
+Any development of these files should be done in the LBLRTM repository. Once modifications are committed to the `master` branch in LBLRTM, they should be pulled into the MT-CKD repo:
+
+```
+cd LBLRTM
+git pull origin master
+cd ..
+git commit LBLRTM -m 'updated continuum'
+```
+
+A similar procedure should be followed for the `util_*.f90`, but that [submodule repository](https://github.com/AER-RC/aer_rt_utils) is updated infrequently.
+
+For all other files, push new code to a branch and submit merge/pull request:
 
 ```
 git clone --recursive git@github.com:AER-RC/MT_CKD.git
