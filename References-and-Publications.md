@@ -4,6 +4,8 @@
 
 #  MT_CKD Water Vapor Continuum Model
 
+* Mlawer, E. J., K.E. Cady-Pereira, J. Mascio, I.E. Gordon, The inclusion of the MT_CKD water vapor continuum model in the HITRAN molecular spectroscopic database, J. Quant. Spectrosc. Radiat. Transfer 306, 108645 (2023)
+
 * Mlawer, E. J., Turner, D. D., Paine, S. N., Palchetti, L., Bianchini, G., Payne, V. H., et al. (2019). Analysis of water vapor absorption in the far-infrared and submillimeter regions using surface radiometric measurements from extremely dry locations. _Journal of Geophysical Research: Atmospheres_, **124**, 8134-8160, doi:10.1029/2018JD029508
 
 * Delamere, J.S., S.A. Clough, V.H. Payne, E.J. Mlawer, D.D. Turner, and R.R. Gamache, A far-infrared radiative closure study in the Arctic: Application to water vapor, _J. Geophys. Res._, **115**, D17106, doi: 10.1029/2009JD012968, 2010.
