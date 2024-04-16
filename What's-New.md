@@ -1,6 +1,6 @@
 | MT_CKD Version | Release Date | Notes |
 | :--- | :--- | :--- |
-| 4.2 | December 2023 | <ul><li>Changes to self, foreign, and self T-dependence in IR window (590-1400 cm-1) derived from AERI; Mlawer/Mascio/Turner.</li></ul> |
+| 4.2 | December 2023 | <ul><li>Changes to self, foreign, and self T-dependence in IR window (590-1400 cm-1) derived from AERI (Mlawer/Mascio/Turner).</li></ul> |
 | 4.1.1 | January 2023 | <ul><li>Minor changes to 4.1.</li></ul> |
 | 4.1 | January 2023 | <ul><li>Revised foreign H2O continuum in Far-IR to adjust for MT_CKD_3.5 changes to self.</li></ul> |
 | 4.0.1 | November 2022 | <ul><li>Added changes to handle negative frequencies for water vapor.</li></ul> |
