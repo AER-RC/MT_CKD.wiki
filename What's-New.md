@@ -1,9 +1,9 @@
 | MT_CKD Version | Release Date | Notes |
 | :--- | :--- | :--- |
 | 4.3 | February 2024 | <ul><li>New foreign continuum coefficients in window regions for wavenumbers greater than 4000 cm-1 were derived using a modification to the MT_CKD line shape formalism that was constrained by results from the following studies from the U. Grenoble group led by A. Campargue:</li><ul><li>Mondelain et al. (2015), doi:10.1039/c5cp01238d</li><li>Vasilchenko et al. (2019), .doi:10.1016/j.jqsrt. 2019.02.01</li><li>Mondelain et al. (2020), doi:10.1016/j.jqsrt.2020.106923</li><li>Fleurbaey et al. (2022), doi.org/10.1016/j.jqsrt.2021.108004</li><li>Koroleva et al. (2023), doi.org/10.1016/j.jqsrt.2022.108432</li></ul> |
-| 4.2 | December 2023 | <ul><li>Changes to self, foreign, and self T-dependence in IR window (590-1400 cm-1) derived from AERI (Mlawer/Mascio/Turner).</li></ul> |
-| 4.1.1 | January 2023 | <ul><li>Minor changes to 4.1.</li></ul> |
-| 4.1 | January 2023 | <ul><li>Revised foreign H2O continuum in Far-IR to adjust for MT_CKD_3.5 changes to self. **Re-released with minor changes to netCDF February 2024.</li></ul> |
+| 4.2 | December 2023 | <ul><li>Changes to self, foreign, and self T-dependence in IR window (590-1400 cm-1) derived from AERI (Mlawer/Mascio/Turner). **Re-released with minor changes to netCDF and make_cnntm file in February 2024.</li></ul> |
+| 4.1.1 | January 2023 | <ul><li>Minor changes to 4.1. **Re-released with minor changes to netCDF in February 2024.</li></ul> |
+| 4.1 | January 2023 | <ul><li>Revised foreign H2O continuum in Far-IR to adjust for MT_CKD_3.5 changes to self. **Re-released with minor changes to netCDF in February 2024.</li></ul> |
 | 4.0.1 | November 2022 | <ul><li>Added changes to handle negative frequencies for water vapor.</li></ul> |
 | 4.0 | October 2022 | <ul><li>The water vapor continuum code has been restructured for its inclusion in HITRAN and put in separate module. The absorption coefficients are now in an external (netCDF) file and the code contains only simple scaling and interpolation operations. The full continuum code (contnm.f90) has been modified to call the new water vapor continuum code (K.E. Cady-Pereira, E. Mlawer).</li></ul> |
 | v3.6 | June 2022 | <ul><li>The water vapor self continuum temperature dependence is now computed as a power law, where the exponent is determined from existing behavior between 270-305K (E. Mlawer, J. Mascio).</li></ul> |
