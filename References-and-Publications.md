@@ -1,3 +1,6 @@
+# Software Reference
+MT_CKD. (2003). Mlawer-Tobin_Clough-Kneizyzs-Davies Continum Model. Developed by E.J. Mlawer and S.A. Clough [Software]. Atmospheric and Environmental Research, Radiation and Climate Group. Retrieved from https://github.com/AER-RC/MT_CKD
+
 # Principal Reference for MT_CKD Continuum Model
 
 * Mlawer, E. J., V. H. Payne, J.-L. Moncet, J. S. Delamere, M. J. Alvarado and D. D. Tobin, Development and recent evaluation of the MT_CKD model of continuum absorption, _Phil. Trans. Roy. Soc. A_, 370, 1-37, doi:10.1098:rsta.2011.0295, 2012.
