@@ -1,5 +1,5 @@
 # Software Reference
-MT_CKD. (2003). Mlawer-Tobin_Clough-Kneizyzs-Davies Continum Model. Developed by E.J. Mlawer and S.A. Clough [Software]. Atmospheric and Environmental Research, Radiation and Climate Group. Retrieved from https://github.com/AER-RC/MT_CKD
+MT_CKD. (2003). Mlawer-Tobin_Clough-Kneizyzs-Davies Continuum Model. Developed by E.J. Mlawer and S.A. Clough [Software]. Atmospheric and Environmental Research, Radiation and Climate Group. Retrieved from https://github.com/AER-RC/MT_CKD
 
 # Principal Reference for MT_CKD Continuum Model
 
